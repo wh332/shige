@@ -17,6 +17,7 @@
 - Vue Router 4
 - Vite
 - CSS3 (渐变、模糊效果)
+- Supabase (后端服务)
 
 ## 项目结构
 
@@ -64,6 +65,28 @@ npm run build
 - 相思 (王维)
 - 江雪 (柳宗元)
 - 望庐山瀑布 (李白)
+
+## 环境配置
+
+### Supabase 配置
+
+项目使用 Supabase 作为后端服务。请按照以下步骤配置：
+
+1. 复制环境变量模板：
+```bash
+cp .env.example .env.local
+```
+
+2. 编辑 `.env.local` 文件，填入您的 Supabase 配置：
+```
+VITE_SUPABASE_URL=https://dpmpxpsbwssmoshpruup.supabase.co
+VITE_SUPABASE_ANON_KEY=your_anon_public_key_here
+SUPABASE_SERVICE_ROLE_KEY=your_service_role_key_here
+```
+
+**重要安全提示：**
+- 不要将包含真实密钥的 `.env.local` 文件提交到版本控制
+- 生产环境请使用安全的密钥管理方式
 
 ## 使用说明
 
